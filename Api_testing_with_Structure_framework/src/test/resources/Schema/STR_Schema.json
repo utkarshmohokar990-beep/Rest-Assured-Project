@@ -1,0 +1,533 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "ProductDetails": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "isNewRow": {
+              "type": "boolean"
+            },
+            "IsActive": {
+              "type": "boolean"
+            },
+            "IsDelete": {
+              "type": "boolean"
+            },
+            "SourceOrganizationId": {
+              "type": "string"
+            },
+            "SourceParentOrganizationId": {
+              "type": "string"
+            },
+            "ProductTypeId": {
+              "type": "string"
+            },
+            "ProductTypeName": {
+              "type": "string"
+            },
+            "ChildId": {
+              "type": "string"
+            },
+            "ChildName": {
+              "type": "string"
+            },
+            "ChildCode": {
+              "type": "string"
+            },
+            "HSNSACCode": {
+              "type": "string"
+            },
+            "CDMSHSNSACCode": {
+              "type": "string"
+            },
+            "RequirementDate": {
+              "type": "null"
+            },
+            "AvailableQuantity": {
+              "type": "integer"
+            },
+            "RequestedQuantity": {
+              "type": "integer"
+            },
+            "SystemName": {
+              "type": "string"
+            },
+            "PriorityId": {
+              "type": "null"
+            },
+            "PriorityName": {
+              "type": "null"
+            },
+            "LocationId": {
+              "type": "null"
+            },
+            "LocationName": {
+              "type": "null"
+            },
+            "SerialNo": {
+              "type": "null"
+            },
+            "ProductConditionId": {
+              "type": "string"
+            },
+            "ProductConditionName": {
+              "type": "string"
+            },
+            "Remark": {
+              "type": "string"
+            },
+            "CGSTPercent": {
+              "type": "integer"
+            },
+            "CGSTAmount": {
+              "type": "integer"
+            },
+            "SGSTPercent": {
+              "type": "integer"
+            },
+            "SGSTAmount": {
+              "type": "integer"
+            },
+            "IGSTPercent": {
+              "type": "integer"
+            },
+            "IGSTAmount": {
+              "type": "integer"
+            },
+            "TotalTaxes": {
+              "type": "array",
+              "items": {}
+            },
+            "EntityId": {
+              "type": "string"
+            },
+            "Quantity": {
+              "type": "null"
+            },
+            "IsTaxExempted": {
+              "type": "boolean"
+            },
+            "UnitOfMeasurementId": {
+              "type": "string"
+            },
+            "UnitOfMeasurementName": {
+              "type": "string"
+            },
+            "MakeName": {
+              "type": "null"
+            },
+            "Rate": {
+              "type": "number"
+            },
+            "Amount": {
+              "type": "integer"
+            },
+            "MRP": {
+              "type": "integer"
+            },
+            "TaxableAmount": {
+              "type": "number"
+            },
+            "TotalTax": {
+              "type": "array",
+              "items": {}
+            },
+            "BaseAmount": {
+              "type": "number"
+            },
+            "Color": {
+              "type": "null"
+            },
+            "InventoryTrackingType": {
+              "type": "string"
+            },
+            "PriceTaxDetailsId": {
+              "type": "null"
+            },
+            "PriceGroupCategoryId": {
+              "type": "string"
+            },
+            "PriceGroupCategoryName": {
+              "type": "string"
+            },
+            "SavedPriceWithTax": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "UnitPrice": {
+                  "type": "integer"
+                },
+                "MinPrice": {
+                  "type": "integer"
+                },
+                "MaxPrice": {
+                  "type": "integer"
+                },
+                "IsRateEditable": {
+                  "type": "boolean"
+                },
+                "EffectiveFromDate": {
+                  "type": "string"
+                },
+                "EffectiveToDate": {
+                  "type": "null"
+                },
+                "IsTaxIncluded": {
+                  "type": "boolean"
+                },
+                "MRP": {
+                  "type": "integer"
+                },
+                "Quantity": {
+                  "type": "integer"
+                },
+                "TotalDiscount": {
+                  "type": "integer"
+                },
+                "ChargeAuthorities": {
+                  "type": "array",
+                  "items": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "ChargeType": {
+                          "type": "string"
+                        },
+                        "ChargeRate": {
+                          "type": "integer"
+                        },
+                        "ChargeAmount": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "ChargeType",
+                        "ChargeRate",
+                        "ChargeAmount"
+                      ]
+                    }
+                  ]
+                },
+                "Taxes": {
+                  "type": "array",
+                  "items": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "TaxComponentName": {
+                          "type": "string"
+                        },
+                        "TaxComponentPercentage": {
+                          "type": "integer"
+                        },
+                        "TaxComponentAmount": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "TaxComponentName",
+                        "TaxComponentPercentage",
+                        "TaxComponentAmount"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "TaxComponentName": {
+                          "type": "string"
+                        },
+                        "TaxComponentPercentage": {
+                          "type": "integer"
+                        },
+                        "TaxComponentAmount": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "TaxComponentName",
+                        "TaxComponentPercentage",
+                        "TaxComponentAmount"
+                      ]
+                    }
+                  ]
+                },
+                "Amount": {
+                  "type": "integer"
+                },
+                "Rate": {
+                  "type": "number"
+                },
+                "TaxableAmount": {
+                  "type": "number"
+                },
+                "BaseAmount": {
+                  "type": "number"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "PriceGroupCategoryId": {
+                  "type": "string"
+                },
+                "PriceGroupCategoryName": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "UnitPrice",
+                "MinPrice",
+                "MaxPrice",
+                "IsRateEditable",
+                "EffectiveFromDate",
+                "EffectiveToDate",
+                "IsTaxIncluded",
+                "MRP",
+                "Quantity",
+                "TotalDiscount",
+                "ChargeAuthorities",
+                "Taxes",
+                "Amount",
+                "Rate",
+                "TaxableAmount",
+                "BaseAmount",
+                "message",
+                "PriceGroupCategoryId",
+                "PriceGroupCategoryName"
+              ]
+            },
+            "ChargeAuthorities": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "ChargeType": {
+                      "type": "string"
+                    },
+                    "ChargeRate": {
+                      "type": "integer"
+                    },
+                    "ChargeAmount": {
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "ChargeType",
+                    "ChargeRate",
+                    "ChargeAmount"
+                  ]
+                }
+              ]
+            },
+            "RateEditableType": {
+              "type": "null"
+            },
+            "MaxPrice": {
+              "type": "integer"
+            },
+            "MinPrice": {
+              "type": "integer"
+            },
+            "EffectiveFromDate": {
+              "type": "string"
+            },
+            "EffectiveToDate": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "id",
+            "isNewRow",
+            "IsActive",
+            "IsDelete",
+            "SourceOrganizationId",
+            "SourceParentOrganizationId",
+            "ProductTypeId",
+            "ProductTypeName",
+            "ChildId",
+            "ChildName",
+            "ChildCode",
+            "HSNSACCode",
+            "CDMSHSNSACCode",
+            "RequirementDate",
+            "AvailableQuantity",
+            "RequestedQuantity",
+            "SystemName",
+            "PriorityId",
+            "PriorityName",
+            "LocationId",
+            "LocationName",
+            "SerialNo",
+            "ProductConditionId",
+            "ProductConditionName",
+            "Remark",
+            "CGSTPercent",
+            "CGSTAmount",
+            "SGSTPercent",
+            "SGSTAmount",
+            "IGSTPercent",
+            "IGSTAmount",
+            "TotalTaxes",
+            "EntityId",
+            "Quantity",
+            "IsTaxExempted",
+            "UnitOfMeasurementId",
+            "UnitOfMeasurementName",
+            "MakeName",
+            "Rate",
+            "Amount",
+            "MRP",
+            "TaxableAmount",
+            "TotalTax",
+            "BaseAmount",
+            "Color",
+            "InventoryTrackingType",
+            "PriceTaxDetailsId",
+            "PriceGroupCategoryId",
+            "PriceGroupCategoryName",
+            "SavedPriceWithTax",
+            "ChargeAuthorities",
+            "RateEditableType",
+            "MaxPrice",
+            "MinPrice",
+            "EffectiveFromDate",
+            "EffectiveToDate"
+          ]
+        }
+      ]
+    },
+    "SourceWarehouseId": {
+      "type": "string"
+    },
+    "SourceOrganizationId": {
+      "type": "string"
+    },
+    "SourceOrganizationName": {
+      "type": "string"
+    },
+    "SourceParentOrganizationId": {
+      "type": "string"
+    },
+    "SourceParentOrganizationName": {
+      "type": "string"
+    },
+    "Status": {
+      "type": "string"
+    },
+    "DocDate": {
+      "type": "string"
+    },
+    "DestinationOrganizationId": {
+      "type": "string"
+    },
+    "DestinationWarehouseId": {
+      "type": "string"
+    },
+    "DestinationWarehouseName": {
+      "type": "null"
+    },
+    "DestinationOrganizationName": {
+      "type": "string"
+    },
+    "DestinationParentOrganizationId": {
+      "type": "string"
+    },
+    "DestinationParentOrganizationName": {
+      "type": "string"
+    },
+    "Tabs": {
+      "type": "string"
+    },
+    "DocumentNumber": {
+      "type": "string"
+    },
+    "SystemName": {
+      "type": "string"
+    },
+    "DocumentTypeName": {
+      "type": "string"
+    },
+    "_params": {
+      "type": "object",
+      "properties": {
+        "module": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "page": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "module",
+        "type",
+        "page"
+      ]
+    },
+    "InventoryTypeName": {
+      "type": "string"
+    },
+    "NatureOfTransactionEnum": {
+      "type": "integer"
+    },
+    "ChannelId": {
+      "type": "string"
+    },
+    "OrganizationId": {
+      "type": "string"
+    },
+    "ParentOrganizationId": {
+      "type": "string"
+    },
+    "InventoryCreatedBy": {
+      "type": "string"
+    },
+    "CreatedByName": {
+      "type": "string"
+    },
+    "TotalQuantity": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "ProductDetails",
+    "SourceWarehouseId",
+    "SourceOrganizationId",
+    "SourceOrganizationName",
+    "SourceParentOrganizationId",
+    "SourceParentOrganizationName",
+    "Status",
+    "DocDate",
+    "DestinationOrganizationId",
+    "DestinationWarehouseId",
+    "DestinationWarehouseName",
+    "DestinationOrganizationName",
+    "DestinationParentOrganizationId",
+    "DestinationParentOrganizationName",
+    "Tabs",
+    "DocumentNumber",
+    "SystemName",
+    "DocumentTypeName",
+    "_params",
+    "InventoryTypeName",
+    "NatureOfTransactionEnum",
+    "ChannelId",
+    "OrganizationId",
+    "ParentOrganizationId",
+    "InventoryCreatedBy",
+    "CreatedByName",
+    "TotalQuantity"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+    "skip": 0,
+    "take": 10,
+    "orderby": "CreatedOn",
+    "asc": -1,
+    "search": "",
+    "view": "list",
+    "open": false,
+    "nav": 0,
+    "filters": {},
+    "OrganizationId": "7ca0a214-3bba-4db8-b985-99f82f035bd9",
+    "ParentOrganizationId": "cd8a1b57-434d-419c-b413-1d8eff091dcb"
+}
